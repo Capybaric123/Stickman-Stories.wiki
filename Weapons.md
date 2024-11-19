@@ -1,0 +1,3 @@
+# Weapons
+
+If you wonder, what are the guns used in the comic are then you came to the right address, here you will find out which weapons were used throughout the episodes. But before we start you should probably check out the **[Time and Era](https://github.com/Capybaric123/Stickman-Stories/wiki/Time-and-Era)** page on this wiki to get an idea of the time in which this whole thing is happening to better understand "Why that weapon is here?"
