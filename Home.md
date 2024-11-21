@@ -6,5 +6,6 @@ This is an official wiki for the comic series called **Stickman-Stories**, this 
 
 ## Table Of Contents
 
-1. [Creators](https://github.com/Capybaric123/Stickman-Stories/wiki/Creators)
-2. [Time and Era](https://github.com/Capybaric123/Stickman-Stories/wiki/Time-and-Era)
+1. **[Creators](https://github.com/Capybaric123/Stickman-Stories/wiki/Creators)**
+2. **[Time and Era](https://github.com/Capybaric123/Stickman-Stories/wiki/Time-and-Era)**
+3. **[Weapons](https://github.com/Capybaric123/Stickman-Stories/wiki/Weapons)**
