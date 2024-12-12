@@ -1,8 +1,6 @@
 # Time and Era
 
-You might be interested "in **which era** is the story happening?", that's a good question. The answer to this is not quite simple...
-
-... **the story begins in the 2020** and each episode of course the **time moves forward**, but still the story is kept in the modern era combat, so you won't find any alien technology here :-).
+You might be interested "in **which era** is the story happening?", that's a good question. The answer to this is not quite simple... **the story begins in the 2020** and each episode of course the **time moves forward**.
 
 ## More Information
 
