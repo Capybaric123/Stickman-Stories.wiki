@@ -1,1 +1,1 @@
-Copyright: Stickman-Stories 2024
+&copy; Stickman-Stories 2024
